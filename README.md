@@ -11,7 +11,7 @@ models that hold up on noisy, multilingual, real-world data.
 
 ## 💼 Experience
 
-| | |
+| Role | What I did |
 |---|---|
 | **Machine Learning intern, SONATRACH (Exploration Division)** · Oct 2026 | Unsupervised ML to identify phase profiles of oil-exploration contracts: weighted K-Prototypes clustering, NLP embeddings (Sentence Transformers), cluster-stability validation. Python, PostgreSQL. |
 | **Data Engineering intern, BNP Paribas El Djazaïr** · Sep 2026 | End-to-end banking data pipeline on a Data Lake (Bronze / Silver / Gold): automated ingestion and distributed processing of 1M+ synthetic transactions, ETL cleaning and analytics. Apache Spark, Airflow, Hadoop HDFS, Python. |

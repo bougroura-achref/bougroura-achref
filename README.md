@@ -12,7 +12,7 @@ work under tight constraints: small parameter budgets, scarce labels and unseen 
 
 ---
 
-## 🏆 Competitions (EXAI datathon, team KONGO)
+## 🚀 Projects
 
 | Project | What it does |
 |---|---|
@@ -21,11 +21,6 @@ work under tight constraints: small parameter budgets, scarce labels and unseen 
 | [**EXAI2026-Miniature-KONGO**](https://github.com/bougroura-achref/EXAI2026-Miniature-KONGO) | Compressing a 28.5M-parameter chess transformer to 1.3 MB with low-rank SVD, 4-bit QAT and distillation |
 | [**arabic-punctuation**](https://github.com/bougroura-achref/arabic-punctuation) | Arabic punctuation restoration with k-fold Arabic BERT ensembles |
 | [**KONGO-DroneRescue**](https://github.com/bougroura-achref/KONGO-DroneRescue) | Drone rescue agent with imitation learning and PPO |
-
-## 🚀 Projects
-
-| Project | What it does |
-|---|---|
 | [**The Refactoring Swarm**](https://github.com/bougroura-achref/tpigl) | Multi-agent LLM system (LangGraph) that repairs broken Python code: an auditor, a fixer and a judge agent loop until the code is clean and passes its tests |
 | [**Road Companion**](https://github.com/bougroura-achref/Road-Companion-main) | Road-safety mobile app (Flutter, Firebase): GPS navigation, highway-code quiz, incident reporting and roadside assistance with live tracking |
 | **Complaint classifier** | ML/NLP model that sorts thousands of noisy, multilingual social-media complaints for a telecom support team |
